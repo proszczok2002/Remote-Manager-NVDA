@@ -1,5 +1,12 @@
 # Historia wydań
 
+## 1.47 — 2026-12-03
+
+- Remote Manager sam ponawia połączenie, gdy serwer milczy, nie potwierdzi przyłączenia do kanału lub zamknie łącze w połowie wiadomości.
+- Przywrócono zgodność połączeń dodatku z NVDA 2025.x i 2026.1.
+- Jeśli stan slotu nie zgadza się z odpowiedzią serwera, dodatek odświeża listę uczestników. Po powrocie zdalnego NVDA sterowanie wznawia się w dotychczasowym trybie F11.
+- Przy pracy bez nadzoru włącz automatyczne łączenie po stronie zdalnego NVDA. Jeżeli używasz tam wbudowanego Remote Access z NVDA 2026.1, zaktualizuj NVDA do wersji co najmniej 2026.2. [Poprawka NV Access](https://github.com/nvaccess/nvda/pull/20131)
+
 ## 1.46 — 2026-11-25
 
 - Na komputerze korzystającym z pomocy zdalnej wybierz `NVDA > Narzędzia > Remote Manager > Schowek > Wyślij do komputera kontrolującego`, aby wysłać tekst ze schowka do pomocnika.
