@@ -1,5 +1,10 @@
 # Historia wydań
 
+## 1.48 — 2026-12-07
+
+- Ustawienia mają trzy przyciski dla całego okna. „Połącz teraz” zapisuje ustawienia i uruchamia stanowiska zaznaczone do automatycznego łączenia. „Połącz przy ponownym uruchomieniu NVDA” zapisuje ustawienia na kolejny start. „Anuluj” odrzuca zmiany.
+- W oknie `NVDA+Alt+Page Up` te same trzy przyciski działają na wybranym wolnym slocie. Wybranie połączenia przy restarcie włącza autostart tylko tego slotu.
+
 ## 1.47 — 2026-12-03
 
 - Remote Manager sam ponawia połączenie, gdy serwer milczy, nie potwierdzi przyłączenia do kanału lub zamknie łącze w połowie wiadomości.

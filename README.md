@@ -5,15 +5,15 @@ Repozytorium rozwojowe i historia robocza dodatku nie są publikowane na GitHubi
 
 ## Najnowsza wersja
 
-**Remote Manager 1.47** dla NVDA 2025.1 lub nowszego.
+**Remote Manager 1.48** dla NVDA 2025.1 lub nowszego.
 
-- [Pobierz z oficjalnej strony autora](https://proszczok.pl/remotemenager/remoteManager-1.47.nvda-addon)
+- [Pobierz z oficjalnej strony autora](https://proszczok.pl/remotemenager/remoteManager-1.48.nvda-addon)
 - [Strona dodatku i instrukcja](https://proszczok.pl/remotemenager/)
-- SHA-256: `51bf975793220ad86c74cce011cddb905e85596e5019e9e8402a22303420a2c5`
+- SHA-256: `a497dd3fa5a8c80d09af6fe89a26e3f1516fa76d21736db70d41f1825fc2a48a`
 
 Paczka obsługuje 32-bitowe NVDA 2025.x oraz 64-bitowe NVDA 2026.1–2026.3.
 
-Po restarcie zdalnego NVDA dodatek utrzymuje tryb F11 i potrafi odnowić połączenie z serwerem, jeśli dotychczasowy stan sesji jest nieaktualny. Żeby zdalne NVDA po restarcie samo wróciło do kanału, włącz tam automatyczne łączenie.
+W Ustawieniach możesz uruchomić zaznaczone stanowiska od razu albo zapisać ich start na kolejne uruchomienie NVDA. W oknie `NVDA+Alt+Page Up` te same działania dotyczą jednego wolnego slotu.
 
 ## Co potrafi dodatek?
 
