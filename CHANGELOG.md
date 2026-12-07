@@ -1,5 +1,19 @@
 # Historia wydań
 
+## 1.49 — 2026-12-07
+
+- Jeśli brakuje hosta lub klucza, główny przycisk zmienia się od razu na „Zapisz”. W Ustawieniach przyciski połączenia dotyczą kompletnych stanowisk zaznaczonych do autostartu.
+- Połączenia używają stałego portu 6837. Pole portu zniknęło z konfiguracji.
+- Pliki do 100 MiB można przesyłać w obu kierunkach, gdy obie strony mają wersję 1.49 lub nowszą. Przy starszej wersji obowiązuje limit odbiorcy lub nadawcy, zależnie od tego, który jest niższy.
+- Podczas pomocy przychodzącej „Kopiuj link” kopiuje dane bieżącej sesji.
+
+### English
+
+- If the host or key is missing, the primary button changes to Save immediately. In Settings, connection actions apply to complete stations selected for automatic connection.
+- Connections use the fixed port 6837. The port field was removed from configuration.
+- Send files up to 100 MiB in either direction when both sides use version 1.49 or later. With an older version, the lower limit applies.
+- While receiving help, Copy link uses the current session details.
+
 ## 1.48 — 2026-12-07
 
 - Ustawienia mają trzy przyciski dla całego okna. „Połącz teraz” zapisuje ustawienia i uruchamia stanowiska zaznaczone do automatycznego łączenia. „Połącz przy ponownym uruchomieniu NVDA” zapisuje ustawienia na kolejny start. „Anuluj” odrzuca zmiany.

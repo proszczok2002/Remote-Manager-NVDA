@@ -5,15 +5,15 @@ Repozytorium rozwojowe i historia robocza dodatku nie są publikowane na GitHubi
 
 ## Najnowsza wersja
 
-**Remote Manager 1.48** dla NVDA 2025.1 lub nowszego.
+**Remote Manager 1.49** dla NVDA 2025.1 lub nowszego.
 
-- [Pobierz z oficjalnej strony autora](https://proszczok.pl/remotemenager/remoteManager-1.48.nvda-addon)
+- [Pobierz z oficjalnej strony autora](https://proszczok.pl/remotemenager/remoteManager-1.49.nvda-addon)
 - [Strona dodatku i instrukcja](https://proszczok.pl/remotemenager/)
-- SHA-256: `a497dd3fa5a8c80d09af6fe89a26e3f1516fa76d21736db70d41f1825fc2a48a`
+- SHA-256: `1469a10398947e8cc412e716438c75413fc1dd8f6fa83b2a2c60aeb6311785eb`
 
 Paczka obsługuje 32-bitowe NVDA 2025.x oraz 64-bitowe NVDA 2026.1–2026.3.
 
-W Ustawieniach możesz uruchomić zaznaczone stanowiska od razu albo zapisać ich start na kolejne uruchomienie NVDA. W oknie `NVDA+Alt+Page Up` te same działania dotyczą jednego wolnego slotu.
+Gdy brakuje danych połączenia, okno pozwala zapisać profil do późniejszego uzupełnienia. W Ustawieniach wspólne akcje dotyczą kompletnych stanowisk zaznaczonych do autostartu, a w oknie `NVDA+Alt+Page Up` dotyczą jednego wolnego slotu. Połączenia zawsze używają portu 6837. Podczas pomocy przychodzącej możesz skopiować link do bieżącej sesji.
 
 ## Co potrafi dodatek?
 
@@ -21,7 +21,7 @@ W Ustawieniach możesz uruchomić zaznaczone stanowiska od razu albo zapisać ic
 - automatycznie ponawia połączenia po przerwie sieciowej;
 - pozwala szybko wybierać komputer i przełączać sterowanie klawiszem F11;
 - obsługuje mowę, dźwięki, brajl, klawiaturę i schowek;
-- przesyła pliki do 20 MB w obu kierunkach;
+- przesyła pliki do 100 MiB w obu kierunkach, gdy obie strony używają wersji 1.49 lub nowszej;
 - udostępnia osobne połączenie „Pomoc do tego komputera”;
 - sprawdza aktualizacje przez HTTPS i weryfikuje paczki za pomocą SHA-256.
 
